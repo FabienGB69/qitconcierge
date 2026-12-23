@@ -6,6 +6,7 @@ import { useSEO } from "@/hooks/useSEO";
 import { publishedPosts, categories, BlogCategory } from "@/data/blogPosts";
 import { Calendar, Clock, ArrowRight } from "lucide-react";
 import SectionCTA from "@/components/SectionCTA";
+import MontelimarCallout from "@/components/MontelimarCallout";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const Blog = () => {
@@ -270,6 +271,9 @@ const Blog = () => {
         </section>
 
         <div className="container mx-auto px-4 md:px-6 max-w-5xl py-16">
+          <div className="mb-6">
+            <MontelimarCallout context="blog" />
+          </div>
           <SectionCTA title={L.ctaTitle} subtitle={L.ctaSub} variant="dark" />
         </div>
       </main>

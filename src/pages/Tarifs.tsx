@@ -5,6 +5,7 @@ import WhatsAppFloat from "@/components/WhatsAppFloat";
 import Pricing from "@/components/Pricing";
 import PricingFAQ from "@/components/PricingFAQ";
 import SectionCTA from "@/components/SectionCTA";
+import MontelimarCallout from "@/components/MontelimarCallout";
 import { useSEO } from "@/hooks/useSEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { ChevronRight } from "lucide-react";
@@ -72,7 +73,10 @@ const Tarifs = () => {
         <Pricing />
         <PricingFAQ />
 
-        <div className="container mx-auto px-4 md:px-6 mb-16 mt-4">
+        <div className="container mx-auto px-4 md:px-6 max-w-5xl mb-16 mt-4">
+          <div className="mb-6">
+            <MontelimarCallout context="pricing" />
+          </div>
           <SectionCTA title={L.ctaTitle} subtitle={L.ctaSub} variant="dark" />
         </div>
       </main>

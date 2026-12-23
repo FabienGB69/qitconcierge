@@ -6,6 +6,7 @@ import Difference from "@/components/Difference";
 import RevenueManagement from "@/components/RevenueManagement";
 import Platforms from "@/components/Platforms";
 import SectionCTA from "@/components/SectionCTA";
+import MontelimarCallout from "@/components/MontelimarCallout";
 import { useSEO } from "@/hooks/useSEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { ChevronRight } from "lucide-react";
@@ -74,7 +75,10 @@ const Methode = () => {
         <RevenueManagement />
         <Platforms />
 
-        <div className="container mx-auto px-4 md:px-6 mb-16 mt-4">
+        <div className="container mx-auto px-4 md:px-6 max-w-5xl mb-16 mt-4">
+          <div className="mb-6">
+            <MontelimarCallout context="method" />
+          </div>
           <SectionCTA title={L.ctaTitle} subtitle={L.ctaSub} variant="dark" />
         </div>
       </main>

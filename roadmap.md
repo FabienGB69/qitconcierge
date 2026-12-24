@@ -1,5 +1,9 @@
 # Roadmap — Qit Concierge
 
+## Correctifs de sécurité des dépendances
+- [x] Mettre à jour les versions vulnérables et confirmer le résultat du scan : aucune vulnérabilité connue dans les 50 dépendances de production.
+- [x] Vérifier la compilation de production, les 35 tests et la navigation avec les deux premières étapes du formulaire d'estimation.
+
 Tâches issues de la session du 27/08/2026. Approche par phases.
 Voir `.lovable/plan.md` pour le détail d'exécution.
 

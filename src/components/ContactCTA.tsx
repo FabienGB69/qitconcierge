@@ -160,7 +160,7 @@ const ContactCTA = () => {
       beds: z.string().trim().max(20).optional().or(z.literal("")),
     }),
     z.object({
-      online: z.enum(["oui", "non"], { required_error: L.answerReq }),
+      online: z.enum(["oui", "non"], { error: L.answerReq }),
       platform: z.string().min(1, L.platformReq),
       listingUrl: z.string().trim().max(500).optional().or(z.literal(""))
         .refine((v) => !v || /^https?:\/\//i.test(v), L.linkInvalid),
@@ -174,9 +174,9 @@ const ContactCTA = () => {
       phone: z.string().trim().min(6, L.phoneReq).max(30),
       email: z.string().trim().email(L.emailInvalid).max(255),
     }),
-  ];
+  ] as const;
 
-  const fullSchema = stepSchemas[0].merge(stepSchemas[1] as never).merge(stepSchemas[2] as never).merge(stepSchemas[3] as never);
+  const fullSchema = stepSchemas[0].merge(stepSchemas[1]).merge(stepSchemas[2]).merge(stepSchemas[3]);
 
   const STEPS = [
     { key: "logement", label: L.stepsLabels[0] },
